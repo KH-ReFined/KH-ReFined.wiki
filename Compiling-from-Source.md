@@ -32,7 +32,7 @@ Save the EXE file after comitting all of the changes. This is the EXE that we wi
 
 ## Preparing DiscordRPC
 
-Firstly, either download or compile [DiscordRPC by Lachee](https://github.com/Lachee/discord-rpc-csharp). Then download [ILMergeGUI]() and extract it somewhere.
+Firstly, either download or compile [DiscordRPC by Lachee](https://github.com/Lachee/discord-rpc-csharp). Then download [ILMergeGUI](https://drive.google.com/file/d/1uDR8SNPv1DWbST6_xdsD-avAzxLhdg7u/view?usp=sharing) and extract it somewhere.
 
 After that, open up ILMergeGUI and drag both ``DiscordRPC.dll`` and ``Newtonsoft.Json.dll`` into it. Check the box right next to ``DiscordRPC.dll`` and then click on the ``Merge`` button! It should look like this before clicking ``Merge``:  
 ![](https://i.imgur.com/6NmPjw6.png)

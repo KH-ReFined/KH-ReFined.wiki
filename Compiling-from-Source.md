@@ -23,10 +23,10 @@ Example:
 ``
 
 Basically, open the EXE in HxD and navigate to the ``Offset``, at that exact offset you should see the pattern stated in ``Source Array``, like so:  
-![](https://imgur.com/btGi7Jo)
+![](https://i.imgur.com/btGi7Jo.png)
 
 If you do not, report this with an Issue. If you do, overwrite the bytes at that offset with the ``Replacement Array`` using Ctrl+B. You should see this, following the example:  
-![](https://imgur.com/LePQcMv)
+![](https://i.imgur.com/LePQcMv.png)
 
 Save the EXE file after comitting all of the changes. This is the EXE that we will work with in dnSpy.
 
@@ -35,7 +35,7 @@ Save the EXE file after comitting all of the changes. This is the EXE that we wi
 Firstly, either download or compile [DiscordRPC by Lachee](https://github.com/Lachee/discord-rpc-csharp). Then download [ILMergeGUI]() and extract it somewhere.
 
 After that, open up ILMergeGUI and drag both ``DiscordRPC.dll`` and ``Newtonsoft.Json.dll`` into it. Check the box right next to ``DiscordRPC.dll`` and then click on the ``Merge`` button! It should look like this before clicking ``Merge``:  
-![](https://imgur.com/6NmPjw6)
+![](https://i.imgur.com/6NmPjw6.png)
 
 It will ask you to declare a name for it, type in ``DiscordRPC.Merged.dll`` and save.
 
@@ -54,12 +54,12 @@ Example:
 Open the EXE you have edited according to ``Reproduce.asm`` with dnSpy.
 
 Then navigate to that field like so:  
-![](https://imgur.com/pEjKa5a)
+![](https://i.imgur.com/pEjKa5a.png)
 
 Then right click said field and choose ``Edit Field...`` if it's a field, or ``Edit Method...`` if it's a method. At the prompted window, make the said change.
 
 In the example, it tells us to change the ``Access`` property from ``protected`` to ``public``. So we do it like so:  
-![](https://imgur.com/yeLIDd2)
+![](https://i.imgur.com/yeLIDd2.png)
 
 Make all the changes, and save the EXE. Then go to ``File -> Reload All Assemblies`` if you overwrote it, or reopen the EXE if you did not before making the rest of the changes.
 

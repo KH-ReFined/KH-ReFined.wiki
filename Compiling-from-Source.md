@@ -5,7 +5,7 @@ The guide consists of a few steps to show you how to interact with the files giv
 1. Working with Reproduce.asm
 2. Preparing DiscordRPC
 3. Working with Properties.spy
-4. Injecting DiscordRPC
+4. Injecting the Libraries
 5. Injecting the Code
 
 ## Working with Reproduce.asm
@@ -63,9 +63,9 @@ In the example, it tells us to change the ``Access`` property from ``protected``
 
 Make all the changes, and save the EXE. Then go to ``File -> Reload All Assemblies`` if you overwrote it, or reopen the EXE if you did not before making the rest of the changes.
 
-## Injecting DiscordRPC
+## Injecting the Libraries
 
-This is really simple. Open the EXE with dnSpy, right click on it and choose ``Merge with Assembly...`` then choose ``DiscordRPC.Merged.dll`` in the prompted window, save and reload.
+This is really simple. Open the EXE with dnSpy, right click on it and choose ``Merge with Assembly...`` then choose the DLL in the prompted window. After injecting all of the libraries this way, save and reload.
 
 That's it! Simple as that.
 
@@ -82,13 +82,15 @@ If the answer to question one is "No":
 
 If any errors prompt up, fix them if you edited it. If you did not, make an issue about it or fix and PR it.
 
+**NOTE:** Keep in mind that Variables.CS for the games may have some constants that you have to set for some versions or some features. Keep this in mind when injecting code.
+
 If the answer to question one is "Yes":
 - Find the file. Folders indicate parent namespaces and classes. For example, ``AxaFormBase/BaseSimpleForm/createInstance.cs`` corresponds to ``AxaFormBase.BaseSimpleForm.createInstance()``.
 - Right click the file in dnSpy and choose ``Edit Class (C#)...`` if the file is a class, ``Edit Method (C#)...`` if the file is a method or a function.
 - Delete all you see on the prompted window, copy the entire file from source, and paste it in that same box.
 - Click ``Compile``.
 
-NOTE: Whilst doing this to any function in ``AxaFormBase.BaseSimpleForm``, you will see an error state the following:  
+**NOTE:** Whilst doing this to any function in ``AxaFormBase.BaseSimpleForm``, you will see an error state the following:  
 ``Invalid token "~" in class, struct, or interface member declaration.``
 
 This is normal. Double click that error, it will take you to the deconstructor function. **Delete it.** When you compile, it will not actually delete it so it's fine to do this.

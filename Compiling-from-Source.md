@@ -63,6 +63,12 @@ In the example, it tells us to change the ``Access`` property from ``protected``
 
 Make all the changes, and save the EXE. Then go to ``File -> Reload All Assemblies`` if you overwrote it, or reopen the EXE if you did not before making the rest of the changes.
 
+## Preparing for Octokit
+
+NOTE: This is completely optional. If you do not want Octokit capabilities, kindly skip this part and do not inject anything in ReFixed/_COMMON other than the Hypervisor.
+
+Before doing anything else, you will need to add the "AssemblyInformationalVersion" variable to the EXE. To do so, right click the EXE with dnSpy and do "Edit Assembly Attributes", then copy and paste ``[assembly: AssemblyInformationalVersion("1.0.0.0")]`` and change the version string to be either 1.0.0.0, 1.0.1.0, 1.0.0.2, or 1.0.1.2 depending on the features and the version of the EXE you are editing.
+
 ## Injecting the Libraries
 
 This is really simple. Open the EXE with dnSpy, right click on it and choose ``Merge with Assembly...`` then choose the DLL in the prompted window. After injecting all of the libraries this way, save and reload.

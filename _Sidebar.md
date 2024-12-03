@@ -9,8 +9,5 @@
 - How do Addons Work
 - How to Create Custom Addons
 - Frequently Asked Questions
-  - General
-  - Kingdom Hearts 
-  - Kingdom Hearts II
-  - Kingdom Hearts - Birth by Sleep
-  - Kingdom Hearts - Dream Drop Distance
+- How to Get Help
+- How to Support the Project

@@ -1,1 +1,0 @@
-This is the main page for the feature set of **Kingdom Hearts II - Re:Fined**.

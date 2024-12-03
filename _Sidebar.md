@@ -1,0 +1,16 @@
+- Home
+- Getting Started
+- Installation on the Steam Deck
+- Game Feature-Set and Details
+  - Kingdom Hearts
+  - Kingdom Hearts II
+  - Kingdom Hearts - Birth by Sleep
+  - Kingdom Hearts - Dream Drop Distance
+- How do Addons Work
+- How to Create Custom Addons
+- Frequently Asked Questions
+  - General
+  - Kingdom Hearts 
+  - Kingdom Hearts II
+  - Kingdom Hearts - Birth by Sleep
+  - Kingdom Hearts - Dream Drop Distance

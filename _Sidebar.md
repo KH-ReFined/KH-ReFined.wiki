@@ -4,6 +4,7 @@
 - Game Feature-Set and Details
   - Kingdom Hearts
   - Kingdom Hearts II
+    - Music Packs
   - Kingdom Hearts - Birth by Sleep
   - Kingdom Hearts - Dream Drop Distance
 - How do Addons Work

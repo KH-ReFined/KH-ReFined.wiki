@@ -4,7 +4,6 @@
 - [Game Feature-Set and Details](https://github.com/KH-ReFined/KH-ReFined/wiki/Game-Features-and-Information)
   - [Kingdom Hearts](https://github.com/KH-ReFined/KH-ReFined/wiki/Kingdom-Hearts)
   - [Kingdom Hearts II](https://github.com/KH-ReFined/KH-ReFined/wiki/Kingdom-Hearts-II)
-    - Music Packs
   - [Kingdom Hearts - Birth by Sleep](https://github.com/KH-ReFined/KH-ReFined/wiki/Kingdom-Hearts:-Birth-by-Sleep)
   - [Kingdom Hearts - Dream Drop Distance](https://github.com/KH-ReFined/KH-ReFined/wiki/Kingdom-Hearts:-Dream-Drop-Distance)
 - [How do Addons Work](https://github.com/KH-ReFined/KH-ReFined/wiki/How-do-Addons-Work%3F)

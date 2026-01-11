@@ -2,11 +2,11 @@
 - [Getting Started](https://github.com/KH-ReFined/KH-ReFined/wiki/Getting-Started)
 - [Installation on the Steam Deck](https://github.com/KH-ReFined/KH-ReFined/wiki/Steam-Deck-Setup)
 - [Game Feature-Set and Details](https://github.com/KH-ReFined/KH-ReFined/wiki/Game-Features-and-Information)
-  - Kingdom Hearts
-  - Kingdom Hearts II
+  - [Kingdom Hearts](https://github.com/KH-ReFined/KH-ReFined/wiki/Kingdom-Hearts)
+  - [Kingdom Hearts II](https://github.com/KH-ReFined/KH-ReFined/wiki/Kingdom-Hearts-II)
     - Music Packs
-  - Kingdom Hearts - Birth by Sleep
-  - Kingdom Hearts - Dream Drop Distance
+  - [Kingdom Hearts - Birth by Sleep](https://github.com/KH-ReFined/KH-ReFined/wiki/Kingdom-Hearts:-Birth-by-Sleep)
+  - [Kingdom Hearts - Dream Drop Distance](https://github.com/KH-ReFined/KH-ReFined/wiki/Kingdom-Hearts:-Dream-Drop-Distance)
 - How do Addons Work
 - How to Create Custom Addons
 - Frequently Asked Questions

@@ -1,0 +1,1 @@
+For fastest support please join the Kingdom Hearts - Re:Fined [Discord](https://discord.gg/kh-refined)

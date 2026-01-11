@@ -1,7 +1,7 @@
-- Home
-- Getting Started
-- Installation on the Steam Deck
-- Game Feature-Set and Details
+- [Home](https://github.com/KH-ReFined/KH-ReFined/wiki)
+- [Getting Started](https://github.com/KH-ReFined/KH-ReFined/wiki/Getting-Started)
+- [Installation on the Steam Deck](https://github.com/KH-ReFined/KH-ReFined/wiki/Steam-Deck-Setup)
+- [Game Feature-Set and Details](https://github.com/KH-ReFined/KH-ReFined/wiki/Game-Features-and-Information)
   - Kingdom Hearts
   - Kingdom Hearts II
     - Music Packs

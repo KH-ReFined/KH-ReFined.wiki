@@ -1,4 +1,4 @@
-# Kingdom Hearts
+# [Kingdom Hearts](https://github.com/KH-ReFined/KH-ReFined/wiki/Kingdom-Hearts)
 
 # Kingdom Hearts II
 

@@ -8,6 +8,6 @@
   - [Kingdom Hearts - Dream Drop Distance](https://github.com/KH-ReFined/KH-ReFined/wiki/Kingdom-Hearts:-Dream-Drop-Distance)
 - [How do Addons Work](https://github.com/KH-ReFined/KH-ReFined/wiki/How-do-Addons-Work%3F)
 - [How to Create Custom Addons](https://github.com/KH-ReFined/KH-ReFined/wiki/How-to-Create-Custom-Addons)
-- Frequently Asked Questions
+- [Frequently Asked Questions](https://github.com/KH-ReFined/KH-ReFined/wiki/Frequently-Asked-Questions)
 - How to Get Help
 - How to Support the Project

@@ -1,6 +1,6 @@
 # [Kingdom Hearts](https://github.com/KH-ReFined/KH-ReFined/wiki/Kingdom-Hearts)
 
-# Kingdom Hearts II
+# [Kingdom Hearts II](https://github.com/KH-ReFined/KH-ReFined/wiki/Kingdom-Hearts-II)
 
 # Kingdom Hearts: Birth by Sleep
 

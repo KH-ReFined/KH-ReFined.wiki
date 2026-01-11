@@ -10,4 +10,4 @@
 - [How to Create Custom Addons](https://github.com/KH-ReFined/KH-ReFined/wiki/How-to-Create-Custom-Addons)
 - [Frequently Asked Questions](https://github.com/KH-ReFined/KH-ReFined/wiki/Frequently-Asked-Questions)
 - [How to Get Help](https://github.com/KH-ReFined/KH-ReFined/wiki/How-to-Get-Help)
-- How to Support the Project
+- [How to Support the Project](https://github.com/KH-ReFined/KH-ReFined/wiki/Contributing-to-the-Project)

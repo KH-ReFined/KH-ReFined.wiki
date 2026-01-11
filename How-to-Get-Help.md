@@ -1,1 +1,1 @@
-For fastest support please join the Kingdom Hearts - Re:Fined [Discord](https://discord.gg/kh-refined)
+For fastest support please join the Kingdom Hearts - Re:Fined [Discord](https://discord.gg/kh-refined) for more information or post in the Ask for Help Here channel

@@ -158,6 +158,17 @@ And there you go! Kingdom Hearts II Final Mix - Re:Fined has been successfully i
 
 ![title screen](https://github.com/user-attachments/assets/b34ee907-0247-4c0b-94d0-fd76385fb3a4)
 
+# Updating Re:Fined
+
+- Step 1: Make sure OpenKH Mods Manager is fully updated by running this script:
+   - `wget https://raw.githubusercontent.com/KHOmega/KH-PC-and-Linux-Setup/refs/heads/main/misc_scripts/updateopenkh -O - | sh`
+   - If necessary, please also re-run the wizard [Alt+W] and uninstall and re-install Panacea.
+
+- Step 2:
+   - Open OpenKH Mods Manager, and if there is an update available, download the update (you can see them by looking for the `Update available` note) and [build the patch as you did previously](#downloading-and-patching-in-refined-files-using-openkh). 
+
+![image](https://github.com/KHOmega/KH-Linux-Setup/assets/93887977/10045628-4da7-4b4a-a86f-d619a30155f1)
+
 # Setting Up Steam Shortcuts
 
 - In Heroic Games Launcher, click on the game you want to make a Steam shortcut for.

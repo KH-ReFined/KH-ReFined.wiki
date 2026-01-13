@@ -178,3 +178,5 @@ And there you go! Kingdom Hearts II Final Mix - Re:Fined has been successfully i
 ![image](https://github.com/KHOmega/KH-Linux-Setup/assets/93887977/c31c9751-e137-4c7f-a135-f11d5cfa2cfc)
 
  - *Note*, if controller inputs are not working, simply either tap your screen, or hold down the `STEAM` button and click down the right touch pad.
+
+This guide was written by KHOmega.

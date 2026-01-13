@@ -14,6 +14,8 @@
 
 - Soft-Reset
 
+- Lock On Plus
+
 - EnablersAP
 
 - World Map GOA Warp

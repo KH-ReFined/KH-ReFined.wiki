@@ -179,4 +179,6 @@ And there you go! Kingdom Hearts II Final Mix - Re:Fined has been successfully i
 
  - *Note*, if controller inputs are not working, simply either tap your screen, or hold down the `STEAM` button and click down the right touch pad.
 
+---
+
 This guide was written by KHOmega.

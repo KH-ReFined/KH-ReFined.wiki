@@ -37,9 +37,9 @@ Resource packs will allow you to change Nobodies, Heartless, Keyblades, add new 
 
 - **Force Controller Prompts** - Forces controller button glyphs, even when using Mouse and Keyboard. Set in the in-game config menu or when starting a new game.
 
-- **Quadratum Command Menu** - A cool command menu from some early Kingdom Hearts 4 footage. Change in the in-game config menu.
+- **Quadratum Command Menu** - A cool command menu from some Kingdom Hearts III Yozora. Change in the in-game config menu.
 
-- **Bypass Save ID** - Allows you to use a save from any platform/region.
+- **Bypass Save ID** - Allows you to use a save from any game store/region.
 
 - **Cutscene FPS Fix** - Allows cutscenes to play at the proper FPS instead of being locked to 30 FPS.
 

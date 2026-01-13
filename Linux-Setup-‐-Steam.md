@@ -150,3 +150,5 @@ If you wish to also have Discord RPC (via [EnderIce2's rpc-bridge](https://githu
     
 If necessary, please also enter this into the game's properties in Steam:
 - `WINEDLLOVERRIDES="version=n,b" SteamDeck=1 %command%`
+
+This guide was written by KHOmega.

@@ -95,3 +95,5 @@ And there you go! Re:Fined has been successfully installed!
 When Re:Fined needs an update, you will be notified in OpenKH. Simply click Download Updates.
 
 ![image](https://github.com/KHOmega/KH-Linux-Setup/assets/93887977/10045628-4da7-4b4a-a86f-d619a30155f1)
+
+This guide was written by KHOmega.

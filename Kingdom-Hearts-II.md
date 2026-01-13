@@ -42,3 +42,5 @@ Resource packs will allow you to change Nobodies, Heartless, Keyblades, add new 
 - **Bypass Save ID** - Allows you to use a save from any platform/region.
 
 - **Cutscene FPS Fix** - Allows cutscenes to play at the proper FPS instead of being locked to 30 FPS.
+
+- **Ultrawide Support**- Allows the game to scale properly when using Ultrawide resolutions.

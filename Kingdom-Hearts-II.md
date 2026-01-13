@@ -25,7 +25,11 @@ Resource packs will allow you to change Nobodies, Heartless, Keyblades, add new 
   - Type B - L2 cycles clockwise. R2 cycles counter-clockwise.
   - Type C - Vanilla. Hold R2 and use right analog to switch targets.
 
-- **EnablersAP**
+- **EnablersAP** - Additional Archipelago features.
+  - Instantaneous Magic Registration.
+  - Instantaneous Movement Updating.
+  - Ability to kill Sora/Roxas on command.
+  - Ability to control the Information Bar, Chest Pop-up, and the Prize Bar independently.
 
 - **World Map GOA Warp** - Adds a Warp Point to the GOA directly from the World Map when landing in Hollow Bastion/Radiant Garden,
 

@@ -27,9 +27,9 @@ Resource packs will allow you to change Nobodies, Heartless, Keyblades, add new 
 
 - **EnablersAP**
 
-- **World Map GOA Warp**
+- **World Map GOA Warp** - Adds a Warp Point to the GOA directly from the World Map when landing in Hollow Bastion/Radiant Garden,
 
-- **Force Controller Prompts**
+- **Force Controller Prompts** - Forces controller button glyphs, even when using Mouse and Keyboard. Set in the in-game config menu or when starting a new game.
 
 - **Quadratum Command Menu** - A cool command menu from some early Kingdom Hearts 4 footage. Change in the in-game config menu.
 

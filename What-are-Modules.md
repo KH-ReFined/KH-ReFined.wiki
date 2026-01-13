@@ -12,6 +12,8 @@ These are:
 - RetryBattles
 - ShortcutForms
 - ShortcutSets
+- AutoAttack
+
 (For more detailed information see [Kingdom Hearts II - Feature Set](https://github.com/KH-ReFined/KH-ReFined/wiki/Kingdom-Hearts-II))
 
 

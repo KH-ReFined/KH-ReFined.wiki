@@ -1,6 +1,5 @@
-# Creating a Music Pack
+# Creating a Music Pack Manually
 
-**Creating a Music Pack manually:**
 
 To create a Music pack, you will need the SCD files you wish to use in the pack and have them properly named according to the Vanilla KH filenames. 
 A list of the filenames and the track they associate with can be found here: [TrackList](https://github.com/skylect-dev/SCDToolkit/blob/dev/music_pack_creator/TrackList.txt).

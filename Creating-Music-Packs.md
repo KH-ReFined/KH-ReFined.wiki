@@ -30,27 +30,22 @@ A list of the filenames and the track they associate with can be found here: [Tr
 [Slot 0](https://github.com/KH-ReFined/KH2-MusicTemplateSLOT0) | [Slot 1](https://github.com/KH-ReFined/KH2-MusicTemplateSLOT1) | [Slot 2](https://github.com/KH-ReFined/KH2-MusicTemplateSLOT2)
 
 
-**Step 2: Create ‘bgm’ folder within Template**
-
-- Create a new folder within the extracted template named ‘bgm’.
-
-
-**Step 3: Place SCD files within the ‘bgm’ folder**
+**Step 2: Place SCD files within the ‘bgm’ folder**
 
 - Create or obtain the SCD files you wish to use. Rename them appropriately and place them into the ‘bgm’ folder. (Refer to the TrackList for each Track’s filename).
 
 
-**Step 4: Edit ‘sys.yml’**
+**Step 3: Edit ‘sys.yml’**
 
 - Open the ‘msg’ folder and then open ‘sys.yml’ with a text editor. This is where you will set the Name and Description for your pack in supported languages. Set the Name and Description of the pack as desired and save the file.
 
 
-**Step 5: Edit ‘mod.yml’**
+**Step 4: Edit ‘mod.yml’**
 
 - Open the file named ‘mod.yml’ in the root of the Template. In this file you will edit the Title, originalAuthor, and Description as you desire. This is what will be displayed in OpenKH Mod Manager.
 
 
-**Step 6: ZIP Files**
+**Step 5: ZIP Files**
 
 - Select the items in the template folder and using a program such as WinRAR, WinZip, 7-Zip or another similar program, add the files to a standard ZIP archive.
  
@@ -58,7 +53,7 @@ A list of the filenames and the track they associate with can be found here: [Tr
 This does not work most of the time and will usually throw an error when installing it into OpenKH.
 
 
-**Step 7: Profit?**
+**Step 6: Profit?**
 
 ---
 

@@ -1,6 +1,8 @@
 # Overview
 Modules are lower-level additions for Re:Fined that utilize its API. These can alter or add entirely new features to the game. Modules allow customization of the feature set *your* Re:Fined installation provides you, letting you fine tune the feel to your preferences.
 
+_**Currently, only Kingdom Hearts II supports Modules.**_
+
 # Examples of Modules
 Re:Fined comes with several modules by default.
 These are: 

@@ -11,7 +11,10 @@ Resource packs will allow you to change Nobodies, Heartless, Keyblades, add new 
   - **Retry Battles** - Retry battles after dying. Allows instantly retrying or opening up the Camp menu to adjust Equipment first.
   - **Shortcut Forms** - Allows you to add Drive Forms to the Shortcut Sets.
   - **Shortcut Sets** - Enables 3 sets of shortcuts to cycle between.
-  - **Auto-Attack**- 
+  - **Auto-Attack**- Allows you to hold X/A to continuously attack, instead of needing to repress the button.
+    - Notes: 
+      - This is the same speed as perfectly timed attack inputs.
+      - This will work for shortcutted Magic.
 
 - **Autosaving**- Allows the game to automatically save to Slot 99. Config menu options are available for Informative, Silent, or Disabled.
   - The frequency and slot used can be changed in the config at: openkh/mod/kh2/dll/reFined.cfg and change saveSlot and saveRoomAmount as desired.

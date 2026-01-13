@@ -8,7 +8,7 @@
   - [Kingdom Hearts - Dream Drop Distance](https://github.com/KH-ReFined/KH-ReFined/wiki/Kingdom-Hearts:-Dream-Drop-Distance)
 - [How do Custom Packs Work](https://github.com/KH-ReFined/KH-ReFined/wiki/How-do-Custom-Packs-Work%3F)
 - [How to Create Custom Packs](https://github.com/KH-ReFined/KH-ReFined/wiki/How-to-Create-Custom-Packs)
-- What are Modules
+- [What are Modules](https://github.com/KH-ReFined/KH-ReFined/wiki/What-are-Modules)
 - [Frequently Asked Questions](https://github.com/KH-ReFined/KH-ReFined/wiki/Frequently-Asked-Questions)
 - [How to Get Help](https://github.com/KH-ReFined/KH-ReFined/wiki/How-to-Get-Help)
 - [How to Support the Project](https://github.com/KH-ReFined/KH-ReFined/wiki/Contributing-to-the-Project)

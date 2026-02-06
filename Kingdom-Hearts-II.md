@@ -3,7 +3,7 @@
 - **Resource Packs** - Allow you to change model, effect, moveset, and itempic files. This is fundamentally similar to Music Packs but for *visuals*.
 Resource packs will allow you to change Nobodies, Heartless, Keyblades, add new moves or full movesets, and add custom Item pictures.
 
-> See - [How do Custom Packs Work](https://github.com/KH-ReFined/KH-ReFined/wiki/How-do-Custom-Packs-Work%3F) | [How to Create Custom Packs](https://github.com/KH-ReFined/KH-ReFined/wiki/How-to-Create-Custom-Packs)
+> See - [How do Custom Packs Work](https://github.com/KH-ReFined/KH-ReFined/wiki/How-do-Custom-Packs-Work%3F) | [How to Create Custom Packs](https://github.com/KH-ReFined/KH-ReFined/wiki/How-to-Create-Custom-Packs) for more info.
 
 - **Modules**
   - **Crown Engine** - Shows the crown on Sora's illustrated photo in the HUD.
@@ -17,6 +17,8 @@ Resource packs will allow you to change Nobodies, Heartless, Keyblades, add new 
     - Notes: 
       - This is the same speed as perfectly timed attack inputs.
       - This will work for shortcutted Magic.
+
+> See [What are Modules](https://github.com/KH-ReFined/KH-ReFined/wiki/What-are-Modules) for more info.
 
 - **Autosaving**- Allows the game to automatically save to Slot 99. Config menu options are available for Informative, Silent, or Disabled.
   - The frequency and slot used can be changed in the config at: openkh/mod/kh2/dll/reFined.cfg and change saveSlot and saveRoomAmount as desired.

@@ -3,6 +3,8 @@
 - **Resource Packs** - Allow you to change model, effect, moveset, and itempic files. This is fundamentally similar to Music Packs but for *visuals*.
 Resource packs will allow you to change Nobodies, Heartless, Keyblades, add new moves or full movesets, and add custom Item pictures.
 
+> See - [How do Custom Packs Work](https://github.com/KH-ReFined/KH-ReFined/wiki/How-do-Custom-Packs-Work%3F) | [How to Create Custom Packs](https://github.com/KH-ReFined/KH-ReFined/wiki/How-to-Create-Custom-Packs)
+
 - **Modules**
   - **Crown Engine** - Shows the crown on Sora's illustrated photo in the HUD.
   - **Encounter Plus** - An added ability that allows enemies to respawn more frequently to allow faster farming.

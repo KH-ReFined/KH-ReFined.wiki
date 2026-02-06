@@ -1,4 +1,4 @@
-## RF_ImportanceLevel
+## [RF_ImportanceLevel](https://github.com/KH-ReFined/KH-ReFined/wiki/RF_ImportanceLevel)
 ## RF_EnsurePrerequisites
 ## RF_CheckIntro
 ## RF_CheckConfig

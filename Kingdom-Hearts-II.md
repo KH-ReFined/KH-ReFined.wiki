@@ -5,6 +5,8 @@
 
 - **Music Packs** - Allow you to have 3 custom replacement options for the in-game music. Music Packs show in the in-game Config menu and can be changed at any time.
 
+- **Audio Packs** - Coming Soon
+
 - **Resource Packs** - Allow you to change model, effect, moveset, and itempic files. This is fundamentally similar to Music Packs but for *visuals*.
 Resource packs will allow you to change Nobodies, Heartless, Keyblades, add new moves or full movesets, and add custom Item pictures.
 

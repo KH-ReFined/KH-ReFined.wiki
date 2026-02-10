@@ -13,4 +13,5 @@
 - [How to Get Help](https://github.com/KH-ReFined/KH-ReFined/wiki/How-to-Get-Help)
 - [How to Support the Project](https://github.com/KH-ReFined/KH-ReFined/wiki/Contributing-to-the-Project)
 - Advanced
+  - [Creating a Module](https://github.com/KH-ReFined/KH-ReFined/wiki/Creating-a-Module)
   - [API Documentation](https://github.com/KH-ReFined/KH-ReFined/wiki/API-Documentation)

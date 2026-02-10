@@ -9,6 +9,7 @@
 - [How do Custom Packs Work](https://github.com/KH-ReFined/KH-ReFined/wiki/How-do-Custom-Packs-Work%3F)
 - [How to Create Custom Packs](https://github.com/KH-ReFined/KH-ReFined/wiki/How-to-Create-Custom-Packs)
   - [Creating Music Packs](https://github.com/KH-ReFined/KH-ReFined/wiki/Creating-Music-Packs)
+  - [Creating Audio Packs](https://github.com/KH-ReFined/KH-ReFined/wiki/Creating-Audio-Packs)
   - [Creating Resource Packs](https://github.com/KH-ReFined/KH-ReFined/wiki/Creating-Resource-Packs)
 - [What are Modules](https://github.com/KH-ReFined/KH-ReFined/wiki/What-are-Modules)
 - [Frequently Asked Questions](https://github.com/KH-ReFined/KH-ReFined/wiki/Frequently-Asked-Questions)

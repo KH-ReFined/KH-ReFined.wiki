@@ -1,5 +1,5 @@
 # Prerequisites
-- **KINGDOM HEARTS HD 1.5+2.5 ReMIX**
+- [**KINGDOM HEARTS HD 1.5+2.5 ReMIX**](https://www.khwiki.com/Kingdom_Hearts_HD_1.5_%2B_2.5_ReMIX)
    - Please ***launch*** the game prior to installing the mod! Failure to do this will cause the game to not boot when modded.
    - Illegitimate copies are not supported! **DO NOT ASK.**
 

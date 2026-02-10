@@ -4,5 +4,5 @@
 ---
 
 - **Laid ground work for Re:Fined**
-- **Modules:**
+- **Modules**
   - **ModuleRF-ClassicCommands** - Restores the Command Menu to work like it did in the PS2 version.

@@ -20,4 +20,4 @@ Resource Packs, are mods, installed via OpenKH, that allow many elements of the 
   - Resource Packs are limited and do not offer any custom code ability, but Re:Fined Modules are capable of checking if a Resource Pack is active before running, and as such, you could combine these to make something very powerful.
   - Resource Packs Will add a config option to the Config menu in-game to configure which slot is currently active.
 
-> For more information and details, please see: Creating a Resource Pack
+> For more information and details, please see: [Creating Resource Packs](https://github.com/KH-ReFined/KH-ReFined/wiki/Creating-Resource-Packs)

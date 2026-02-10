@@ -12,6 +12,9 @@ Music Packs are mods, installed via OpenKH, that allow you to have up to 3 custo
 
 > For more information and details, please see: [Creating Music Packs](https://github.com/KH-ReFined/KH-ReFined/wiki/Creating-Music-Packs)
 
+# Audio Packs
+...
+
 # Resource Packs
 Resource Packs, are mods, installed via OpenKH, that allow many elements of the game to be altered. This could be anything from visual changes to movesets to itempics. The Packs are separated into a max of 3 slots, allowing you to swap between installed Packs in real time without needing to relaunch the game. Simply install like any normal mod, and Re:Fined will handle the rest.
 

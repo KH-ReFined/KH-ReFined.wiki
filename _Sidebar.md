@@ -1,5 +1,5 @@
 - [Home](https://github.com/KH-ReFined/KH-ReFined/wiki)
-- [Getting Started](https://github.com/KH-ReFined/KH-ReFined/wiki/Getting-Started)
+- [Installation on Windows](https://github.com/KH-ReFined/KH-ReFined/wiki/Installation-on-Windows)
 - [Installation on the Steam Deck](https://github.com/KH-ReFined/KH-ReFined/wiki/Steam-Deck-Setup)
 - [Game Feature-Set and Details](https://github.com/KH-ReFined/KH-ReFined/wiki/Game-Features-and-Information)
   - [Kingdom Hearts](https://github.com/KH-ReFined/KH-ReFined/wiki/Kingdom-Hearts)

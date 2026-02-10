@@ -1,4 +1,4 @@
-# Kingdom Hearts II - Status and Feature-set
+# Kingdom Hearts II - Feature-Set and Details
 
 - **Music Packs** - Allow you to have 3 custom replacement options for the in-game music. Music Packs show in the in-game Config menu and can be changed at any time.
 

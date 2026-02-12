@@ -50,7 +50,6 @@ What it means:
 2. `arr[1]` = `TitleID` (string ID for the Config menu label)
 3. Next `Count` values = `ButtonIDs` list (string IDs for each option label)
 4. Next `Count` values = `DescriptionIDs` list (string IDs for each option description)
-5. Next `Count` values = Bitwise setting for each option in the entry `0x00` = OFF, `0x01` = Option1, `0x02` = Option2, `0x03` = Option3.
 
 Total length is:
 $$2 + 2 \times Count$$

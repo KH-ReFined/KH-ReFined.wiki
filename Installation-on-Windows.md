@@ -87,7 +87,24 @@ In this section, we will be downloading the necessary patches to properly run Re
 
 And there you go! Kingdom Hearts II Final Mix - Re:Fined has been successfully installed! You will know it has worked when you see `Re:Fined by TopazTK` on the title screen.
 
+![title screen](https://github.com/user-attachments/assets/b34ee907-0247-4c0b-94d0-fd76385fb3a4)
+
 And there you go! Re:Fined has been successfully installed!
+
+----
+
+# Working Screenshots
+
+<details><summary>Examples</summary>
+<p align="center">
+<img src="https://github.com/user-attachments/assets/d7035075-1f0c-4f2b-b83a-3c76ee68d842" />
+<img src="https://github.com/user-attachments/assets/2c70d4d1-d93e-4416-89f8-49f1cd5d03fa" />
+<img src="https://github.com/user-attachments/assets/1a0bfa3d-a37e-48de-a32c-a21b88518194" />
+<img src="https://github.com/user-attachments/assets/0f4a1924-762a-4d87-a802-3f778da1a0c4" />
+</p>
+</details>
+
+----
 
 ## Updating Re:Fined:
 - Step 1: If there is an update, OpenKH will alert you.

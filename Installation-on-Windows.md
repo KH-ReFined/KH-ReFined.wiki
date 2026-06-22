@@ -1,17 +1,19 @@
 # Prerequisites
 - [**KINGDOM HEARTS HD 1.5+2.5 ReMIX**](https://www.khwiki.com/Kingdom_Hearts_HD_1.5_%2B_2.5_ReMIX)
-   - Please ***launch*** the game prior to installing the mod! Failure to do this will cause the game to not boot when modded.
-   - Illegitimate copies are not supported! **DO NOT ASK.**
+   - Please ***launch*** the game prior to modding to ensure the game works beforehand! Failure to do this will cause the game to not boot when modded.
+   - Illegitimate copies are not supported!
+
 
 - [**OpenKH**](https://github.com/OpenKH/OpenKh/releases)
    - Download `openkh.zip` from the latest numbered release.
-
+   - OpenKH ***needs*** to be on your C: drive, or else mods will not work correctly. 
 - [**Visual C++ Redistributable Runtimes All-in-One**](https://www.techpowerup.com/download/visual-c-redistributable-runtime-package-all-in-one/)
    - Download and run `install_all.bat`
 
-- [**.NET 8.0 Desktop Runtime**](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.22-windows-x64-installer)
+- [**.NET 8.0 Runtime**](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.22-windows-x64-installer)
 
-- [**.NET 8.0 Runtime**](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-8.0.22-windows-x64-installer)
+- [**.NET 8.0 Desktop Runtime**](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-8.0.22-windows-x64-installer)
+----
 
 ## OpenKH Setup:
 
@@ -48,13 +50,14 @@ When you are done, you should be at this screen!
 <img width="645" height="441" alt="image" src="https://github.com/user-attachments/assets/08de91e5-1031-4b4c-a52b-605a8160e36c" />
 </p>
 
-# Installation
+## Downloading and Patching in Re:Fined using OpenKH:
 
 In this section, we will be downloading the necessary patches to properly run Re:Fined.
 
 - Step 1: In OpenKH, select the `Mods` button on the top, and then select `Install a new mod`.
    - Under `Add a new mod from GitHub`, enter `KH-ReFined/KH2-MAIN`, as seen in the screenshot below, and then click `Install`.
-   - **Optional**: Download additional Re:Fined Mods, such as Voice Packs, [Heartless Colors](https://github.com/KH-ReFined/KH2-VanillaEnemy), and [Vanilla OST](https://github.com/KH-ReFined/KH2-VanillaOST)
+   - **Optional**: Additional Re:Fined Mods, such as Voice Packs, Heartless Colors, and Vanilla OST can be found [here](https://github.com/KH-ReFined/KH-ReFined#additional-content).
+      - *Note*: If you download the additional add-ons, please make sure to place the add-ons ***above*** the main patch!
 
 <p align="center">
 <img width="645" height="441" alt="image" src="https://github.com/user-attachments/assets/0f1349d8-7324-4dab-a3f1-e3be10c730b7" />
@@ -85,17 +88,13 @@ In this section, we will be downloading the necessary patches to properly run Re
 And there you go! Kingdom Hearts II Final Mix - Re:Fined has been successfully installed! You will know it has worked when you see `Re:Fined by TopazTK` on the title screen.
 
 <p align="center">
-<img width="1920" alt="Screenshot 2025-09-02 150816" src="https://github.com/user-attachments/assets/b52b974a-2159-4a5b-8376-26ae64ae916b" />
+<img width="1920" height="1080" alt="Screenshot 2025-09-02 150816" src="https://github.com/user-attachments/assets/b52b974a-2159-4a5b-8376-26ae64ae916b" />
 </p>
 
 And there you go! Re:Fined has been successfully installed!
 
 ## Updating Re:Fined:
-
-When Re:Fined needs an update, you will be notified in OpenKH. Simply click Download Updates.
+- Step 1: If there is an update, OpenKH will alert you.
+    - Click `Download updates`, and then ***rebuild***.
 
 ![image](https://github.com/KHOmega/KH-Linux-Setup/assets/93887977/10045628-4da7-4b4a-a86f-d619a30155f1)
-
----
-
-This guide was written by KHOmega.
